@@ -1,1 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>формы</title>
+</head>
+<body>
+        <h2> меню </h2>
+  <ol >
+      <li><a href="head.html"> главная страница </a></li>
+      <li><a href="table.html"> моя программа </a></li>
+      <li><a href="thematic_page.html"> форма </a></li>
+      <li><a href="thematic_page.html#album"> магазин </a></li>
+  </ol>
 
+    <h1>Формы</h1>
+    <h2>контактные данные</h2>
+    <form action="https://postman-echo.com/post"  method="POST" target="_blank">
+
+     <p> Введите ваше ФИО <input type="Text" name="fio"></p>
+     <p> Введите вашу группу <input type="Text" name="group"></p>
+     <p> Введите ваш возраст <input type="number" name="age" min="0" max="100"></p>
+     <p> Введите ваш номер телефона <input type="tel" name="Fnumber"></p>
+     <p> Введите вашу электронную почту <input type="Text" name="email"></p>
+     <p>Укажите дату отправки: <input name="user_date" type="date" value='2000-01-01'></p>
+     <p><input type="submit" value="Отправить">
+     <input type="reset" value="Очистить"></p>
+    </form>
+    <h2>заказ путевки</h2>
+    <form action="https://postman-echo.com/post" method="POST" target="_blank">
+        
+        <p>Ваше имя:</p>
+        <input type="text" name="client_name" placeholder="Иван Иванов" required><br><br>
+
+        <p>Куда хотите поехать?:</p>
+        <select name="destination">
+        <option value="Китай">Китай</option>
+        <option value="Мьянма">Мьянма</option>
+        <option value="США">США</option>
+        <option value="Беларусь">Беларусь</option>
+        </select><br><br>
+
+        <p>Количество человек:</p>
+        <input type="number" name="people_count" value="2" min="1" max="10"><br><br>
+        
+        <p>Бюджет на человека:</p>
+        <input type="number" name="budget" value="50000" min="10000"><br><br>
+
+        <p>Дата вылета:</p>
+        <input type="date" name="departure_date"><br><br>
+
+        <p>Класс перелета:</p>
+        <input type="radio" name="class" value="Эконом" checked> Эконом<br>
+        <input type="radio" name="class" value="Бизнес"> Бизнес<br><br>
+
+        <p>Что важно в поездке?:</p>
+        <input type="checkbox" name="preferences" value="Пляж" checked> Пляж<br>
+        <input type="checkbox" name="preferences" value="Экскурсия"> Экскурсия<br>
+        <input type="checkbox" name="preferences" value="Шоппинг"> Шоппинг<br><br>
+
+        <p>Особые пожелания:</p>
+        <textarea name="notes" rows="3" style="width: 300px;"></textarea><br><br>
+
+        <p>Пароль от личного кабинета:</p>
+        <input type="password" name="user_password" required><br>
+
+        <p>Электронная почта:</p>
+        <input type="email" name="email" placeholder="ivan@mail.ru" required><br>
+
+        <p>Мобильный телефон:</p>
+        <input type="tel" name="phone" placeholder="+7 (999) 123-45-67"><br><br>
+
+        <input type="hidden" name="form_type" value="tour_selection"><br>
+
+        <button type="submit" style="padding: 10px 20px; background: tomato; color: black">
+            Оформить заказ
+        </button>
+    </form>
+</body>
+</html>
