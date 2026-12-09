@@ -9,7 +9,6 @@ fetch("./json/programm.json")
     document.querySelector("#people-list").innerHTML = people
       // Для каждого человека из массива строим HTML-карточку.
       .map(person => `
-        <div class="col">
           <div class="d-flex flex-column m-1 p-1 border bg-body" style="width: 300px;">
             <img src="${person.photo}" class="people" alt="${person.alt}">
             <div class="card-body">
