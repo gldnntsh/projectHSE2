@@ -1,63 +1,63 @@
 [
   {
     "id": "1",
-    "title": "Фото 1",
+    "title": "малазия",
     "vendor_code": "100",
     "description": "путевка 1",
     "img": "images/one.jpg"
   },
   {
     "id": "2",
-    "title": "Фото 2",
+    "title": "швейцария",
     "vendor_code": "200",
     "description": "путевка 2",
     "img": "images/two.jpg"
   },
   {
     "id": "3",
-    "title": "Фото 3",
+    "title": "сингапур",
     "vendor_code": "300",
     "description": "путевка 3",
     "img": "images/three.jpg"
   },
   {
     "id": "4",
-    "title": "Фото 4",
+    "title": "китай",
     "vendor_code": "400",
     "description": "путевка 4",
     "img": "images/four.jpg"
   },
   {
     "id": "5",
-    "title": "Фото 5",
+    "title": "италия",
     "vendor_code": "500",
     "description": "путевка 5",
     "img": "images/five.jpg"
   },
   {
     "id": "6",
-    "title": "Фото 6",
+    "title": "франция",
     "vendor_code": "600",
     "description": "путевка 6",
     "img": "images/six.jpg"
   },
   {
     "id": "7",
-    "title": "Фото 7",
+    "title": "австрия",
     "vendor_code": "700",
     "description": "путевка 7",
     "img": "images/seven.jpg"
   },
   {
     "id": "8",
-    "title": "Фото 8",
+    "title": "испания",
     "vendor_code": "800",
     "description": "путевка 8",
     "img": "images/eight.jpg"
   },
   {
     "id": "9",
-    "title": "Фото 9",
+    "title": "нидерланды",
     "vendor_code": "900",
     "description": "путевка 9",
     "img": "images/nine.jpg"
