@@ -11,7 +11,7 @@ fetch("./json/programm.json")
       .map(person => `
         <div class="col">
           <div class="d-flex flex-column m-1 p-1 border bg-body" style="width: 300px;">
-            <img src="${person.photo}" class="card-img people" alt="${person.alt}">
+            <img src="${person.photo}" class="people" alt="${person.alt}">
             <div class="card-body">
               <p class="card-subtitle text-secondary">${person.role}</p>
               <h6 class="card-title">${person.name}</h6>
