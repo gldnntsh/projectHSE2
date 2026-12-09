@@ -4,18 +4,51 @@
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1" name="viewport">
     <title>Моя образовательная программа</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h5>Моя образовательная программа</h5>
-    </header>
-  <nav>  
-    <ol>
-      <li><a href="head.html"> главная страница</a></li>
-      <li><a href="my_program.html" class="active">обо мне</a></li>
-      <li><a href="form.html">форма</a></li>
-      <li><a href="shop.html">магазин</a></li>
-    </ol>
-  </nav>
+    <div class="container">
+        <header class="card card-header">
+            <div class="card-body">
+                <h5>главная страница</a></h5>
+            </div>
+        </header>
+        <div class="card">
+            <nav class="card-body">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item"><a class="nav-link" href="head.html">первая страница</a></li>
+                    <li class="nav-item"><a class="nav-link" href="form.html">форма</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Фото</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="my_program.html">я и моя образовательная программа</a></li>
+                </ul>
+            </nav>
+            <main class="card-body">
+                <h5 class="card-title text-center" id="program-title">Я и моя образовательная программа</h5>
+                <p class="card-text" id="program-description"></p>
+
+                <h6 class="card-subtitle">О программе</h6>
+                <p class="card-text">
+                    <span id="program-details"></span>
+                    <a id="programUrl" target="_blank"><br>Ссылка на программу</a>
+                </p>
+
+                <h6 class="card-subtitle">Основные участники программы</h6>
+                <div id="people-list" class="d-flex flex-row flex-wrap justify-content-around bg-light"></div>
+            </main>
+
+            <footer class="card card-footer">
+                <div class="card-body">
+                    <p>Footer</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/programm.js" defer></script>
+</body>
+</html>
   
