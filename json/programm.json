@@ -11,12 +11,28 @@
       "name": "Сергеева Наталья Валерьевна",
       "email": "natvalsergeeva@edu.hse.ru",
       "photo": "images/ya.jpg"
+      "alt": "aото студента",
+      "note": "Студент",
+      "kr1Url": "https://gldnntsh.github.io/projectHSE/",
+      "kr2Url": ""
     },
     {
       "role": "Академический руководитель",
       "name": "Щербакова Алина Вячеславовна",
-      "email": "asherbackova@edu.hse.ru",
+      "email": "asherbackova@hse.ru",
       "photo": "images/academruck.jpg"
+      "alt": "фото академического руководителя",
+      "note": "Научно-педагогический стаж: 17 лет.",
+      "siteUrl": "https://www.hse.ru/staff/ashcherbakova/?ysclid=mxfsx8c27w891918012"
+    },
+     {
+      "role": "Менеджер образовательной программы",
+      "name": "Мартыненкова Александра Евгеньевна",
+      "email": "amartynenkova@hse.ru",
+      "photo": "images/martynenkova.jpg",
+      "alt": "фото менеджера программы",
+      "note": "Менеджер образовательной программы: Мировая экономика",
+      "siteUrl": "https://www.hse.ru/org/persons/160982075/?ysclid=mxfsvf0y8i989325054"
     }
   ]
 }
