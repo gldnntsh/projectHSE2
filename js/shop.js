@@ -12,7 +12,7 @@ fetch("json/shop.json")
             <p class="card-text text-muted" style="font-size: 1em;">${product.description}</p>
           
             <input type="hidden" name="vendor_code" value="${product.vendor_code}">
-            <p class="card-text mb-0 mt-auto">Количвество путевок:
+            <p class="card-text mb-0 mt-auto">Количество путевок:
               <input class="w-25" type="number" name="rating_${product.id}" value="0" min="0" max="10">
             </p>
           </div>
