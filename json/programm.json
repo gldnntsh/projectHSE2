@@ -10,8 +10,8 @@
       "role": "Студент",
       "name": "Сергеева Наталья Валерьевна",
       "email": "natvalsergeeva@edu.hse.ru",
-      "photo": "images/ya.jpg"
-      "alt": "aото студента",
+      "photo": "images/ya.jpg",
+      "alt": "фото студента",
       "note": "Студент",
       "kr1Url": "https://gldnntsh.github.io/projectHSE/",
       "kr2Url": ""
@@ -20,7 +20,7 @@
       "role": "Академический руководитель",
       "name": "Щербакова Алина Вячеславовна",
       "email": "asherbackova@hse.ru",
-      "photo": "images/academruck.jpg"
+      "photo": "images/academruck.jpg",
       "alt": "фото академического руководителя",
       "note": "Научно-педагогический стаж: 17 лет.",
       "siteUrl": "https://www.hse.ru/staff/ashcherbakova/?ysclid=mxfsx8c27w891918012"
