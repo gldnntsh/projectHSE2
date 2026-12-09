@@ -21,7 +21,7 @@ fetch("./json/programm.json")
                 ${person.kr1Url ? `<a href="${person.kr1Url}" target="_blank"><br>Контрольная 1</a>` : ''}
                 ${person.kr2Url ? `<a href="${person.kr2Url}" target="_blank"><br>Контрольная 2</a>` : ''}
               ` : `
-                <a href="${person.siteUrl}" target="_blank"><br>Ссылка на страницу, сайт или репозиторий</a>
+                <a href="${person.siteUrl}" target="_blank"><br>Ссылка на старницу ВШЭ</a>
               `}
             </div>
           </div>
