@@ -30,3 +30,42 @@
 .card-body a:hover {
   text-decoration: underline;
 }
+
+.body {
+    padding: 20px;
+}
+
+.my-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.my-header {
+    text-align: center;
+    border-bottom: 1px;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.my-header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.my-nav ol {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.my-nav a:hover {
+    text-decoration: underline;
+}
+.my-footer {
+    text-align: center;
+    color: grey;
+    margin-top: 40px;
+    font-size: 14px;
+}
