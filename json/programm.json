@@ -10,13 +10,13 @@
       "role": "Студент",
       "name": "Сергеева Наталья Валерьевна",
       "email": "natvalsergeeva@edu.hse.ru",
-      "photo": "img/student.jpg"
+      "photo": "images/ya.jpg"
     },
     {
-      "role": "Руководитель",
-      "name": "Петров Пётр Петрович",
-      "email": "petrov@example.ru",
-      "photo": "img/head.jpg"
+      "role": "Академический руководитель",
+      "name": "Щербакова Алина Вячеславовна",
+      "email": "asherbackova@edu.hse.ru",
+      "photo": "images/academruck.jpg"
     }
   ]
 }
